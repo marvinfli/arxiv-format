@@ -1,0 +1,52 @@
+% !TEX root = ../main.tex
+
+\section{Equation examples}
+\label{sec:equations}
+These examples use the existing \texttt{mathtools} package and personal macros.
+
+\subsection{Aligned derivation with one equation number}
+Use \texttt{aligned} inside \texttt{equation} when the whole calculation should
+have one label, as in \cref{eq:quadratic-step}. For
+$\loss(\theta)=\tfrac12\norm{\theta}^2$ and a gradient step with step size $\eta$,
+\begin{equation}
+\label{eq:quadratic-step}
+\begin{aligned}
+    \loss\!\left(\theta-\eta\nabla\loss(\theta)\right)
+        &= \frac12\norm{\theta-\eta\theta}^2 \\
+        &= \frac12(1-\eta)^2\norm{\theta}^2 \\
+        &= (1-\eta)^2\loss(\theta).
+\end{aligned}
+\end{equation}
+
+\subsection{Aligned equations with separate numbers}
+Use \texttt{align} to label individual lines. Here \cref{eq:gradient,eq:hessian}
+can be cited separately. Add \verb|\notag| to suppress a particular line number.
+\begin{align}
+    \nabla\loss(\theta) &= \theta, \label{eq:gradient} \\
+    \Hess &= \diag(1,\ldots,1). \label{eq:hessian}
+\end{align}
+
+\subsection{Piecewise definition}
+The \texttt{cases} environment aligns expressions and their conditions.
+For $\delta>0$, the Huber loss is
+\begin{equation}
+\label{eq:huber}
+    h_\delta(r)=
+    \begin{cases}
+        \frac12 r^2, & \abs{r}\le\delta, \\
+        \delta\left(\abs{r}-\frac12\delta\right), & \abs{r}>\delta.
+    \end{cases}
+\end{equation}
+
+\subsection{Grouped equations}
+The \texttt{subequations} environment gives a shared parent number and lettered
+parts, such as (5a) and (5b). Actual numbers update automatically.
+\begin{subequations}\label{eq:training-system}
+\begin{align}
+    g_t &= \nabla\loss(\theta_t), \label{eq:training-gradient} \\
+    \theta_{t+1} &= \theta_t-\eta g_t. \label{eq:training-update}
+\end{align}
+\end{subequations}
+Refer to the whole group with \verb|\eqref{eq:training-system}|
+to obtain \eqref{eq:training-system}, or a single part with
+\verb|\eqref{eq:training-update}| to obtain \eqref{eq:training-update}.

@@ -1,0 +1,13 @@
+% !TEX root = ../main.tex
+
+% Illustrative coordinates; replace with your own data.
+\begin{tikzpicture}
+\begin{axis}[
+    width=\linewidth, height=4.5cm,
+    xlabel={Epoch}, ylabel={Accuracy},
+    xmin=0, xmax=10, ymin=0, ymax=1.05,
+    tick label style={font=\small}, grid=major
+]
+\addplot[orange!80!black, thick, mark=*] coordinates {(0,0.40) (2,0.55) (4,0.67) (6,0.75) (8,0.80) (10,0.83)};
+\end{axis}
+\end{tikzpicture}

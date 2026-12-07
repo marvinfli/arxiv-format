@@ -1,0 +1,33 @@
+% !TEX root = ../main.tex
+
+\input{sections/notation}
+
+\section{Additional details}
+\label{app:details}
+Use this appendix for proofs, experimental settings, and supplementary results.
+Appendix sections are lettered; theorem numbering follows automatically.
+
+\begin{lemma}\label{lem:appendix}
+    For the example quadratic loss, $\loss(-\theta)=\loss(\theta)$.
+\end{lemma}
+\begin{proof}
+    Squaring each component removes its sign.
+\end{proof}
+
+\subsection{Example prompt}
+\begin{promptbox}[Example summarization prompt]
+Summarize the supplied passage in three sentences. Preserve the central
+claim, state the evidence, and identify one limitation. Do not add facts
+that are absent from the passage.
+\end{promptbox}
+
+\section{Deferred proofs}
+\label{app:proofs}
+\subsection{Proof of the quadratic loss theorem}
+\label{app:minimum-proof}
+% The starred command retains the original theorem number and statement.
+\minimumtheorem*
+\begin{proof}[Proof of \cref{thm:minimum}]
+    Since $\loss(\theta)=\frac12\sum_{i=1}^{d}\theta_i^2\ge0$, equality holds
+    exactly when $\theta=0$. Thus the origin is the unique minimizer.
+\end{proof}

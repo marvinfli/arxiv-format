@@ -1,0 +1,51 @@
+% !TEX root = ../main.tex
+
+\section{Example notation and theorem}
+\label{sec:theory}
+For $\theta \in \R^d$, define $\loss(\theta)=\frac12\norm{\theta}^2$ and
+\[
+    \thetaref = \argmin_{\theta\in\R^d}\loss(\theta).
+\]
+\begin{definition}[Euclidean ball]
+    For $r>0$, let $\ball_r=\{\theta\in\R^d : \norm{\theta}\le r\}$.
+\end{definition}
+\paragraph{Informal statement.}
+The quadratic loss is minimized only at the origin. The formal statement is
+\cref{thm:minimum}; its proof is in \cref{app:minimum-proof}.
+
+% Write the statement once; \minimumtheorem* repeats it with its original number.
+\begin{restatable}[Quadratic loss minimizer]{theorem}{minimumtheorem}\label{thm:minimum}
+    The loss $\loss$ has the unique minimizer $\thetaref=0$.
+\end{restatable}
+
+\begin{remark}
+    \Cref{thm:minimum} illustrates the shared, section-based theorem numbering.
+    Write $\trainalg$ for a training algorithm and $\ensalg$ for an ensemble
+    algorithm. The operator $\logitavg$ can denote logit averaging.
+    Conditional notation is written as $P\left(Y=1\given X=x\right)$.
+\end{remark}
+
+\begin{lemma}\label{lem:nonnegative}
+    For every $\theta\in\R^d$, $\loss(\theta)\ge0$.
+\end{lemma}
+\begin{proof}
+    Each term in $\loss(\theta)=\frac12\sum_i\theta_i^2$ is nonnegative.
+\end{proof}
+\begin{proposition}\label{prop:hessian}
+    The Hessian of $\loss$ is $\Hess=\diag(1,\ldots,1)$.
+\end{proposition}
+\begin{proof}
+    Differentiating twice gives $\partial^2\loss/\partial\theta_i^2=1$;
+    all mixed partial derivatives vanish.
+\end{proof}
+\begin{corollary}
+    The loss is strictly convex.
+\end{corollary}
+\begin{objective}[Example learning objective]
+    Find $\theta\in\ball_r$ minimizing $\loss(\theta)$.
+\end{objective}
+\begin{example}
+    For $d=2$ and $\theta=(1,2)$, $\loss(\theta)=5/2$.
+\end{example}
+The theorem, lemma, and proposition share this section's counter:
+\cref{thm:minimum,lem:nonnegative,prop:hessian}.

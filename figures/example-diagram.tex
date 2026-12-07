@@ -1,0 +1,10 @@
+% !TEX root = ../main.tex
+
+% Included inside a figure environment in sections/examples.tex.
+\begin{tikzpicture}
+    \node[draw, rounded corners, minimum width=2.5cm, minimum height=1cm] (data) at (0,0) {Training data};
+    \node[draw, rounded corners, minimum width=2.5cm, minimum height=1cm] (algorithm) at (4,0) {Algorithm $\trainalg$};
+    \node[draw, rounded corners, minimum width=2.5cm, minimum height=1cm] (model) at (8,0) {Model $\theta$};
+    \draw[->, thick] (data) -- (algorithm);
+    \draw[->, thick] (algorithm) -- (model);
+\end{tikzpicture}

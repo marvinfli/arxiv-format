@@ -1,0 +1,30 @@
+% !TEX root = ../main.tex
+
+\section{Notation}
+\label{sec:notation}
+The following notation is used in the examples. Edit the definitions in
+\texttt{macros.tex} and keep this reader-facing table consistent with them.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$\R^d$ & Real vectors of dimension $d$ \\
+$\theta,\thetaref$ & Parameter and reference or optimal parameter \\
+$\loss$ & Loss function \\
+$\trainalg,\ensalg$ & Training and ensemble algorithms \\
+$\ball_r$ & Euclidean ball of radius $r$ centered at zero \\
+$\norm{\theta}$ & Euclidean norm \\
+$\Hess$ & Hessian matrix \\
+$\E$ & Expectation \\
+$\var,\cov$ & Variance and covariance \\
+$\KL{P}{Q}$ & Kullback--Leibler divergence \\
+$\ones$ & Indicator symbol (distinct from the vector $\bone$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Additional notation}
+For distributions $P$ and $Q$, write $\KL{P}{Q}$ for KL divergence.
+Convergence examples include $X_n\cvP X$, $X_n\cvd X$, and $X_n\cvas X$.
+Vector examples include $\bx$, $\by$, $\bw$, $\btheta$, $\bone$, and $\bzero$.

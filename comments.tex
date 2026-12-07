@@ -1,0 +1,9 @@
+% !TEX root = main.tex
+% Editorial annotations. Toggle them together in main.tex.
+\newcommand{\draftnote}[3]{\ifdraftcomments\textcolor{#1}{[#2: #3]}\fi}
+\newcommand{\todo}[1]{\draftnote{orange!80!black}{TODO}{#1}}
+\newcommand{\outline}[1]{\draftnote{brown}{Outline}{#1}}
+% Both \tocite and \tocite[reference to find] are supported.
+\newcommand{\tocite}[1][]{\ifdraftcomments\textcolor{orange!80!black}{[cite\if\relax\detokenize{#1}\relax\else: #1\fi]}\fi}
+\newcommand{\marvin}[1]{\draftnote{blue!70!black}{Marvin}{#1}}
+\newcommand{\tatsu}[1]{\draftnote{red}{Tatsu}{#1}}

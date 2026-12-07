@@ -1,0 +1,20 @@
+% !TEX root = ../main.tex
+
+\begin{table}[htbp]
+\centering
+\caption{Illustrative results only. Accuracy is a percentage (higher is better);
+loss is unitless (lower is better). The bold method has the best value in every
+column in this example. Numeric columns align on the decimal point.}
+\label{tab:grouped-results}
+\begin{tabular}{@{}l S[table-format=2.1] S[table-format=1.2] S[table-format=2.1] S[table-format=1.2]@{}}
+\toprule
+& \multicolumn{2}{c}{Dataset A} & \multicolumn{2}{c}{Dataset B} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & {Accuracy $\uparrow$} & {Loss $\downarrow$} & {Accuracy $\uparrow$} & {Loss $\downarrow$} \\
+\midrule
+Baseline & 72.3 & 0.84 & 68.5 & 0.92 \\
+Variant & 75.1 & 0.76 & 70.2 & 0.85 \\
+\textbf{Proposed} & 78.6 & 0.65 & 74.8 & 0.73 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,81 @@
+% !TEX root = ../main.tex
+
+\section{Examples of citations, figures, tables, references}
+\label{sec:others}
+
+\subsection{Citations}
+Citations use \verb+natbib+. The documentation may be found at
+\begin{center}
+	\url{http://mirrors.ctan.org/macros/latex/contrib/natbib/natnotes.pdf}
+\end{center}
+
+Here is an example usage of the two main commands (\verb+citet+ and \verb+citep+): Some people thought a thing \citep{kour2014real, keshet2016prediction} but other people thought something else \citep{kour2014fast}. Many people have speculated that if we knew exactly why \citet{kour2014fast} thought this\dots
+
+\subsection{Figures}
+\lipsum[10]
+See Figure \ref{fig:fig1}. Here is how you add footnotes. \footnote{Sample of the first footnote.}
+\lipsum[11]
+
+\input{figures/workflow}
+
+\subsection{Tables}
+See awesome Table~\ref{tab:table}.
+
+The documentation for \verb+booktabs+ (`Publication quality tables in LaTeX') is available from:
+\begin{center}
+	\url{https://www.ctan.org/pkg/booktabs}
+\end{center}
+
+
+\begin{table}
+	\caption{Sample table title}
+	\centering
+	\begin{tabular}{lll}
+		\toprule
+		\multicolumn{2}{c}{Part}                   \\
+		\cmidrule(r){1-2}
+		Name     & Description     & Size ($\mu$m) \\
+		\midrule
+		Dendrite & Input terminal  & $\sim$100     \\
+		Axon     & Output terminal & $\sim$10      \\
+		Soma     & Cell body       & up to $10^6$  \\
+		\bottomrule
+	\end{tabular}
+	\label{tab:table}
+\end{table}
+
+\subsection{Lists}
+\begin{itemize}
+	\item Lorem ipsum dolor sit amet
+	\item consectetur adipiscing elit.
+	\item Aliquam dignissim blandit est, in dictum tortor gravida eget. In ac rutrum magna.
+\end{itemize}
+
+
+
+\subsection{Plots}
+\Cref{fig:loss-curve} shows illustrative loss values, not experimental results.
+\input{figures/loss-curve}
+
+\subsection{Side-by-side panels}
+\Cref{fig:panels} combines two illustrative curves. Each panel has its own
+caption and label: see \cref{fig:panels-loss,fig:panels-accuracy}.
+\input{figures/side-by-side}
+
+\subsection{Draft annotations}
+\ifdraftcomments
+The following are examples of editorial comments, hidden together by setting
+\verb|\draftcommentsfalse| in the preamble.
+\todo{Replace the example data before submission.}
+\marvin{Check the notation.}
+\tatsu{Clarify the assumptions.}
+Citation placeholders work as \tocite\ or \tocite[reference on generalization].
+\else
+Editorial annotations are hidden in this version.
+\fi
+
+\subsection{Grouped results table}
+\Cref{tab:grouped-results} illustrates grouped dataset headings, metric
+directions, and decimal-aligned numbers. Replace these invented values with
+measured results before using the table in a paper.
+\input{tables/grouped-results}

@@ -1,0 +1,33 @@
+% !TEX root = scratch.tex
+% Standalone math scratchpad. Compile from this directory:
+%   latexmk -pdf scratch.tex
+\documentclass{article}
+\usepackage{mathtools}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{dsfont}
+\input{../macros}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\begin{document}
+
+% Replace this example with whatever math you want to try.
+\[
+    \loss(\theta)=\frac12\norm{\theta}^2,
+    \qquad
+    \thetaref=\argmin_{\theta\in\R^d}\loss(\theta).
+\]
+\begin{align*}
+    \nabla\loss(\theta) &= \theta, \\
+    \loss\!\left(\theta-\eta\nabla\loss(\theta)\right)
+        &= (1-\eta)^2\loss(\theta).
+\end{align*}
+
+\end{document}

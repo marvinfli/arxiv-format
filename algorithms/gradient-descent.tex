@@ -1,0 +1,15 @@
+% !TEX root = ../main.tex
+
+\begin{algorithm}[htbp]
+\caption{Gradient descent (illustrative training algorithm)}
+\label{alg:gradient-descent}
+\begin{algorithmic}[1]
+\Require Differentiable loss $\loss$, initial parameter $\theta_0$, step size $\eta>0$, number of steps $T$
+\Ensure Final parameter $\theta_T$
+\For{$t=0,\ldots,T-1$}
+    \State $g_t\gets\nabla\loss(\theta_t)$ \Comment{Compute the gradient}
+    \State $\theta_{t+1}\gets\theta_t-\eta g_t$ \label{line:gradient-update}
+\EndFor
+\State \Return $\theta_T$
+\end{algorithmic}
+\end{algorithm}

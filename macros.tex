@@ -1,0 +1,53 @@
+% !TEX root = main.tex
+% Personal math notation; required packages are loaded in main.tex.
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\ones}{\mathds{1}}
+\newcommand{\Hess}{\mathbf{H}}
+\newcommand{\E}{\mathbf{E}}
+\newcommand{\lambdamax}{\lambda_{\max}}
+\newcommand{\dtheta}{d\theta}
+\newcommand{\w}{\textbf{w}}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\corr}{\operatorname{Corr}}
+\newcommand{\cov}{\operatorname{Cov}}
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+\newcommand{\dv}[2]{\frac{\dd #1}{\dd #2}}
+\newcommand{\pdv}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\inner}[2]{#1 \cdot #2}
+\newcommand{\thetaref}{\theta^*}
+
+\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
+\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
+
+
+% Learning and ensemble notation
+\newcommand{\loss}{\mathcal{L}}
+\newcommand{\trainalg}{\mathcal{A}}
+\newcommand{\ensalg}{\mathcal{E}}
+\newcommand{\ball}{\mathcal{B}}
+% Use inside \left ... \right, e.g. \left( X \given Y \right).
+\newcommand{\given}{\,\middle|\,}
+\DeclareMathOperator*{\argmin}{argmin}
+\DeclareMathOperator*{\logitavg}{LogitAvg}
+
+% Additional reusable math helpers (existing notation is preserved).
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\sign}{sign}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\KL}[2]{\operatorname{KL}\!\left(#1\,\middle\|\,#2\right)}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\bx}{\mathbf{x}}
+\newcommand{\by}{\mathbf{y}}
+\newcommand{\bw}{\mathbf{w}}
+\newcommand{\btheta}{\boldsymbol{\theta}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bzero}{\mathbf{0}}
+\newcommand{\cv}{\to}
+\newcommand{\cvL}{\xrightarrow{\mathcal{L}}}
+\newcommand{\cvd}{\xrightarrow{d}}
+\newcommand{\cvP}{\xrightarrow{P}}
+\newcommand{\cvas}{\xrightarrow{\mathrm{a.s.}}}
+\newcommand{\eqdistrib}{\overset{d}{=}}
