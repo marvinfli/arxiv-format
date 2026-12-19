@@ -21,6 +21,7 @@
 \usepackage{lipsum}         % Can be removed after putting your text content
 \usepackage{graphicx}
 \usepackage{natbib}
+\setcitestyle{round}
 \usepackage{doi}
 \usepackage{xcolor}
 \usepackage{subcaption}
@@ -94,6 +95,10 @@
 pdftitle={A template for the arxiv style},
 pdfsubject={q-bio.NC, q-bio.QM},
 pdfauthor={Marvin Li},
+colorlinks=true,
+citecolor=blue!60!black,
+linkcolor=blue!60!black,
+urlcolor=blue!60!black,
 }
 
 \begin{document}
@@ -113,7 +118,7 @@ pdfauthor={Marvin Li},
 \input{sections/algorithm}
 \input{sections/examples}
 
-\bibliographystyle{unsrtnat}
+\bibliographystyle{plainnat}
 \bibliography{references}  %%% Uncomment this line and comment out the ``thebibliography'' section below to use the external .bib file (using bibtex) .
 
 
